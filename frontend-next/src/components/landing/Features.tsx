@@ -43,11 +43,11 @@ export function Features() {
             <div className="section-container">
                 {/* Header */}
                 <div className="section-header">
-                    <span className="section-badge">Features</span>
+                    {/* <span className="section-badge">Features</span> */}
                     <h2 className="section-title">Complete Security Suite</h2>
-                    <p className="section-subtitle">
+                    {/* <p className="section-subtitle">
                         Everything you need to secure your Aptos smart contracts
-                    </p>
+                    </p> */}
                 </div>
 
                 {/* Grid */}

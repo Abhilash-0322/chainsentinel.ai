@@ -359,7 +359,7 @@ Provide Move-specific guidance with code examples. Reference Aptos framework sta
             "responseMode": response_mode,
             "modelConfigs": {
                 "fulfillmentPrompt": system_prompt,
-                "temperature": 0.7,
+                "temperature": 0.3,
                 "topP": 1,
                 "maxTokens": 4096,
                 "presencePenalty": 0,

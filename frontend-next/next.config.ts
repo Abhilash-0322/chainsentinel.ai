@@ -1,8 +1,14 @@
+import path from "node:path";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   // Enable React strict mode for better development experience
   reactStrictMode: true,
+
+  // Prevent Turbopack from inferring the parent home directory as the workspace root.
+  turbopack: {
+    root: path.join(__dirname),
+  },
 
   // Environment variables available at build time
   env: {

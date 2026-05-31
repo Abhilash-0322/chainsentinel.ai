@@ -56,7 +56,7 @@ Security and compliance rules are expressed as human-readable policies, allowing
 
 ```bash
 # Navigate to project root
-cd aptoscomplyagent
+cd chainsentinel.ai
 
 # Create virtual environment
 python -m venv venv
