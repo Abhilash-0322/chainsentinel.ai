@@ -1,3 +1,6 @@
 *.env
 venv
 *.md
+.next
+node_modules
+*.tsbuildinfo
