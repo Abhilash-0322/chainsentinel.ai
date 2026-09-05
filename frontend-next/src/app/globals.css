@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #f5f2eb;
+  --cream-dark: #ebe6dc;
+  --charcoal: #1c1c1c;
+  --charcoal-soft: #2a2a2a;
+  --ink: #0f0f0f;
+  --stone: #6b6560;
+  --accent: #c4a574;
+  --accent-muted: #a68b5b;
+  --border: #d4cfc4;
+  --success: #2d6a4f;
+  --danger: #9b2c2c;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-dark: var(--cream-dark);
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-soft: var(--charcoal-soft);
+  --color-ink: var(--ink);
+  --color-stone: var(--stone);
+  --color-accent: var(--accent);
+  --color-accent-muted: var(--accent-muted);
+  --color-border: var(--border);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-sans-swiss);
+  --font-serif: var(--font-serif-editorial);
+  --font-mono: var(--font-mono-code);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans-swiss), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .editorial-grid {
+    gap: 2rem;
+  }
+}
+
+.chapter-marker {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  color: var(--stone);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.8s ease forwards;
+}
