@@ -1,3 +1,5 @@
 *.env
 venv
 *.md
+node_modules
+dist
