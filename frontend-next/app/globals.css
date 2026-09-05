@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root {
+  --obs-bg: #030712;
+  --obs-bg-deep: #010409;
+  --obs-surface: rgba(8, 16, 32, 0.72);
+  --obs-surface-raised: rgba(12, 22, 42, 0.88);
+  --obs-gold: #d4af37;
+  --obs-gold-soft: #f0d78c;
+  --obs-cyan: #22d3ee;
+  --obs-cyan-glow: rgba(34, 211, 238, 0.35);
+  --obs-gold-glow: rgba(212, 175, 55, 0.25);
+  --obs-text: #f8fafc;
+  --obs-muted: #94a3b8;
+  --obs-border: rgba(148, 163, 184, 0.12);
+  --obs-border-glow: rgba(34, 211, 238, 0.22);
+  --obs-danger: #fb7185;
+  --obs-success: #34d399;
+  --obs-warning: #fbbf24;
+}
+
+@theme inline {
+  --color-background: var(--obs-bg);
+  --color-foreground: var(--obs-text);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-cinzel);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--obs-bg-deep);
+}
+
+body {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(34, 211, 238, 0.08), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(212, 175, 55, 0.06), transparent),
+    linear-gradient(180deg, #030712 0%, #010409 100%);
+  color: var(--obs-text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.35);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--obs-gold), var(--obs-cyan));
+  border-radius: 999px;
+}
+
+.glass-panel {
+  background: var(--obs-surface);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--obs-border);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+    0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fff 0%, var(--obs-gold-soft) 45%, var(--obs-cyan) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cyan-glow {
+  box-shadow: 0 0 40px var(--obs-cyan-glow);
+}
+
+.gold-glow {
+  box-shadow: 0 0 40px var(--obs-gold-glow);
+}
+
+.obs-grid {
+  background-image:
+    linear-gradient(rgba(34, 211, 238, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.6; }
+  70% { transform: scale(1.15); opacity: 0; }
+  100% { transform: scale(0.95); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
