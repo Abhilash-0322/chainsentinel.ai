@@ -13,8 +13,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "ChainSentinel.ai",
-  description: "Real-time compliance and security monitoring for Aptos blockchain dApps. Scan, validate, and monitor smart contracts with AI-powered vulnerability detection.",
+  title: "ChainSentinel | Blockchain security, in real time",
+  description: "A live security command center for smart contract scanning, transaction monitoring, AI analysis, and automated blockchain workflows.",
   keywords: ["Aptos", "blockchain", "smart contracts", "security", "AI", "compliance"],
 };
 
@@ -25,13 +25,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <head>
-        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-      </head>
       <body
         className={`${inter.variable} ${spaceGrotesk.variable} antialiased`}
         style={{ 
-          fontFamily: 'var(--font-body)',
+          fontFamily: 'var(--font-inter)',
           background: 'var(--bg-dark)',
           color: 'var(--text-primary)'
         }}

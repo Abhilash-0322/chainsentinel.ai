@@ -480,3 +480,186 @@ body::before {
     font-size: 2rem !important;
   }
 }
+
+/* =========================================================
+   ChainSentinel Command Center visual system
+   ========================================================= */
+:root {
+  --bg-dark: #070a0d;
+  --bg-primary: #0b1014;
+  --bg-secondary: #10171c;
+  --bg-tertiary: #151f25;
+  --surface: rgba(16, 23, 28, 0.86);
+  --surface-light: rgba(24, 35, 41, 0.78);
+  --surface-raised: #172229;
+  --text-primary: #edf8f4;
+  --text-secondary: #98aaa9;
+  --text-muted: #607070;
+  --primary: #66e3be;
+  --accent-primary: #66e3be;
+  --accent-secondary: #9cffd7;
+  --accent: #a5f3fc;
+  --primary-glow: rgba(102, 227, 190, 0.2);
+  --accent-primary-glow: rgba(102, 227, 190, 0.2);
+  --success: #66e3be;
+  --warning: #f6c56a;
+  --danger: #ff7f86;
+  --info: #8bc7ff;
+  --border-color: rgba(198, 232, 223, 0.11);
+  --border-strong: rgba(198, 232, 223, 0.2);
+  --shadow-lg: 0 24px 80px rgba(0, 0, 0, 0.42);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+}
+
+html {
+  background: var(--bg-dark);
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% -5%, rgba(102, 227, 190, 0.09), transparent 28rem),
+    radial-gradient(circle at 100% 12%, rgba(139, 199, 255, 0.055), transparent 30rem),
+    var(--bg-dark);
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  z-index: -1;
+  background-image: linear-gradient(rgba(165, 243, 252, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(165, 243, 252, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: linear-gradient(to bottom, black, transparent 78%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(102, 227, 190, 0.3);
+  color: #f4fffb;
+}
+
+.eyebrow,
+.section-kicker,
+.panel-kicker {
+  color: var(--primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.command-panel {
+  background: linear-gradient(145deg, rgba(22, 34, 41, 0.9), rgba(11, 16, 20, 0.94));
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.2);
+}
+
+.command-button {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 0.84rem;
+  font-weight: 700;
+  gap: 8px;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 16px;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+
+.command-button:hover {
+  transform: translateY(-1px);
+}
+
+.command-button:active {
+  transform: translateY(0);
+}
+
+.command-button.primary {
+  background: var(--primary);
+  color: #07110f;
+  box-shadow: 0 8px 24px rgba(102, 227, 190, 0.14);
+}
+
+.command-button.primary:hover {
+  background: #8df1d1;
+  box-shadow: 0 10px 30px rgba(102, 227, 190, 0.25);
+}
+
+.command-button.ghost {
+  background: rgba(197, 229, 222, 0.045);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.command-button.ghost:hover {
+  background: rgba(197, 229, 222, 0.09);
+  border-color: var(--border-strong);
+}
+
+.status-pill {
+  align-items: center;
+  background: rgba(102, 227, 190, 0.08);
+  border: 1px solid rgba(102, 227, 190, 0.2);
+  border-radius: 999px;
+  color: var(--primary);
+  display: inline-flex;
+  font-size: 0.7rem;
+  font-weight: 700;
+  gap: 7px;
+  letter-spacing: 0.05em;
+  padding: 6px 10px;
+  text-transform: uppercase;
+}
+
+.status-pill::before {
+  background: currentColor;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(102, 227, 190, 0.1);
+  content: '';
+  height: 6px;
+  width: 6px;
+}
+
+@media (max-width: 768px) {
+  body::after {
+    background-size: 42px 42px;
+  }
+
+  .command-button {
+    min-height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}

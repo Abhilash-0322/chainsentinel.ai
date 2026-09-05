@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Navbar } from '@/components/ui/Navbar';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import './dashboard.css';
+import '../command-center.css';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'https://chainsentinel-ai.onrender.com';
 const WS_URL = process.env.NEXT_PUBLIC_WS_URL || 'wss://chainsentinel-ai.onrender.com/ws';

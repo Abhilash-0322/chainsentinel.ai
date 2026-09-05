@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { Navbar } from '@/components/ui/Navbar';
 import './trading.css';
+import '../command-center.css';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'https://chainsentinel-ai.onrender.com';
 

@@ -321,3 +321,227 @@
     gap: 16px;
   }
 }
+
+/* Command-center navigation */
+.unified-navbar {
+  padding: 12px 20px;
+  background: linear-gradient(180deg, rgba(7, 10, 13, 0.92), rgba(7, 10, 13, 0));
+}
+
+.unified-navbar.scrolled {
+  background: rgba(7, 10, 13, 0.86);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+}
+
+.navbar-container {
+  max-width: 1440px;
+  min-height: 58px;
+  padding: 7px 10px 7px 14px;
+  background: rgba(13, 20, 24, 0.86);
+  border: 1px solid rgba(198, 232, 223, 0.12);
+  border-radius: 14px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+  gap: 20px;
+}
+
+.navbar-logo {
+  gap: 10px;
+  padding: 5px 8px 5px 0;
+}
+
+.logo-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #06100d;
+  box-shadow: 0 0 0 4px rgba(102, 227, 190, 0.08), 0 8px 22px rgba(102, 227, 190, 0.18);
+}
+
+.logo-icon::before {
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(255,255,255,.55), transparent);
+}
+
+.logo-lockup {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.logo-text {
+  color: var(--text-primary);
+  font-size: 0.98rem;
+  letter-spacing: -0.04em;
+}
+
+.logo-caption {
+  color: var(--text-muted);
+  font-size: 0.54rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.navbar-links {
+  gap: 2px;
+  justify-content: flex-start;
+}
+
+.nav-link {
+  gap: 7px;
+  padding: 10px 12px;
+  color: #82918f;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.nav-link::before {
+  background: rgba(102, 227, 190, 0.08);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text-primary);
+}
+
+.nav-link.active {
+  background: rgba(102, 227, 190, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(102, 227, 190, 0.14);
+}
+
+.nav-link.active svg {
+  color: var(--primary);
+}
+
+.navbar-actions {
+  gap: 9px;
+}
+
+.nav-network {
+  align-items: center;
+  color: var(--primary);
+  display: flex;
+  font-size: 0.6rem;
+  font-weight: 800;
+  gap: 6px;
+  letter-spacing: 0.08em;
+  margin-right: 5px;
+  white-space: nowrap;
+}
+
+.nav-network::before {
+  background: currentColor;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(102, 227, 190, 0.09);
+  content: '';
+  height: 5px;
+  width: 5px;
+}
+
+.nav-network svg {
+  display: none;
+}
+
+.nav-github {
+  border-color: var(--border-color);
+  height: 34px;
+  width: 34px;
+}
+
+.nav-github:hover {
+  background: rgba(102, 227, 190, 0.08);
+  border-color: rgba(102, 227, 190, 0.22);
+  color: var(--primary);
+  transform: none;
+}
+
+.nav-cta {
+  align-items: center;
+  background: var(--primary);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: none;
+  color: #06100d;
+  display: inline-flex;
+  font-size: 0.72rem;
+  font-weight: 800;
+  gap: 5px;
+  padding: 10px 12px;
+}
+
+.nav-cta:hover {
+  background: #8df1d1;
+  box-shadow: 0 8px 22px rgba(102, 227, 190, 0.2);
+}
+
+.mobile-menu-btn {
+  color: var(--text-primary);
+}
+
+.mobile-menu {
+  background: rgba(11, 16, 20, 0.98);
+  border-bottom: 1px solid var(--border-color);
+  padding: 14px 20px 20px;
+}
+
+.mobile-menu-header {
+  align-items: center;
+  color: var(--text-muted);
+  display: flex;
+  font-size: 0.66rem;
+  font-weight: 700;
+  justify-content: space-between;
+  letter-spacing: 0.12em;
+  padding: 4px 8px 12px;
+  text-transform: uppercase;
+}
+
+.mobile-menu-command {
+  align-items: center;
+  display: flex;
+  gap: 4px;
+}
+
+.mobile-link {
+  border: 1px solid transparent;
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  justify-content: flex-start;
+}
+
+.mobile-link svg:last-child {
+  margin-left: auto;
+}
+
+.mobile-link.active {
+  background: rgba(102, 227, 190, 0.09);
+  border-color: rgba(102, 227, 190, 0.16);
+  color: var(--text-primary);
+}
+
+.mobile-link.active svg:first-child {
+  color: var(--primary);
+}
+
+.mobile-cta {
+  align-items: center;
+  background: var(--primary);
+  border-radius: 9px;
+  color: #06100d;
+  display: flex;
+  font-size: 0.84rem;
+  font-weight: 800;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 13px;
+}
+
+@media (max-width: 1120px) {
+  .nav-network {
+    display: none;
+  }
+}

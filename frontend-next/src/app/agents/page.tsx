@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Navbar } from '@/components/ui/Navbar';
 import Link from 'next/link';
 import './agents.css';
+import '../command-center.css';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'https://chainsentinel-ai.onrender.com';
 
