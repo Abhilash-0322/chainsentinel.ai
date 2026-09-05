@@ -22,6 +22,8 @@ export default function Dashboard() {
     setMarket(results[2].status === "fulfilled" ? results[2].value : null);
     setOffline(results.some((item) => item.status === "rejected"));
   };
+  // The async request resolves after the effect and synchronizes external API state.
+  // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { void load(); }, []);
   const tokens = market?.tokens?.length ? market.tokens : fallbackMarket.map((token) => ({ symbol: token.symbol, name: token.name, price: token.price, price_change_percentage_24h: token.change }));
   return <AppShell><PageHead eyebrow="Operator console / 00" title={<>Good evening, <span className="gradient-text">sentinel.</span></>} description="The live operating picture for your on-chain security posture. Signals are prioritized so your team can move with confidence."><button className="button small ghost" onClick={() => void load()}><RefreshCw size={13} style={{ verticalAlign: "-2px", marginRight: 5 }} />Refresh signals</button></PageHead>
